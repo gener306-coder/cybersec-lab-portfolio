@@ -94,7 +94,7 @@ Cada laboratorio sigue un ciclo de 5 fases (detalle completo en [`CLAUDE.md`](CL
 | [`CLAUDE.md`](CLAUDE.md) | Contrato pedagógico: roles, ciclo SDD, reglas de calidad y flujo Git |
 | [`docs/`](docs/) | [Metodología y ética](docs/metodologia-y-etica.md) · [Roadmap](docs/roadmap.md) |
 | [`.github/`](.github/) | Plantilla de Pull Request de auditoría |
-| [`templates/`](templates/) | Plantillas de `SPEC.md`, `findings-report.md`, `lab-report.md`, `post-mortem.md` |
+| [`templates/`](templates/) | Plantillas SDD: [SPEC](templates/SPEC-template.md) · [lab-report](templates/lab-report-template.md) · [findings-report](templates/findings-report-template.md) · [finding](templates/finding-template.md) · [post-mortem](templates/post-mortem-template.md) |
 | [`labs/`](labs/) | Laboratorios organizados por bloque (00 → 05) |
 | `notas/` | Notas personales locales — no versionadas |
 
