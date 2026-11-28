@@ -1,0 +1,124 @@
+# =====================================================================
+#  .gitignore — Portafolio de laboratorios de ciberseguridad
+#  Principio: NADA sensible, pesado o derivado de un objetivo sale del
+#  equipo local. Ante la duda, se ignora y se documenta en el informe.
+# =====================================================================
+
+# --- Notas personales / borradores (nunca se publican) ----------------
+notas/
+
+# --- Capturas de tráfico ----------------------------------------------
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.erf
+*.snoop
+
+# --- Volcados de memoria y artefactos forenses ------------------------
+*.dmp
+*.mdmp
+*.hdmp
+*.mem
+*.raw
+*.vmem
+*.vmsn
+*.vmss
+*.lime
+core
+core.*
+*.core
+
+# --- Wordlists y diccionarios grandes ---------------------------------
+*.dic
+*.lst
+rockyou*
+wordlists/
+*.wordlist
+
+# --- Llaves privadas, certificados y material criptográfico -----------
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.ppk
+*.gpg
+*.asc
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+!*.pub.example
+
+# --- Secretos, variables de entorno y credenciales temporales ---------
+.env
+.env.*
+!.env.example
+*.secret
+*.secrets
+secrets/
+credentials*
+creds*
+*.creds
+*.kdbx
+loot/
+*.hash
+*.hashes
+hashes.txt
+*.potfile
+hashcat.potfile
+john.pot
+*.ntds
+SAM
+SYSTEM
+SECURITY
+
+# --- Imágenes de discos y máquinas virtuales --------------------------
+*.qcow2
+*.qcow
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+*.img
+
+# --- Burp Suite / proxies ---------------------------------------------
+*.burp
+*.burp.bak
+burp-temp/
+.BurpSuite/
+
+# --- Salidas de herramientas que pueden contener datos sensibles ------
+# (Los fragmentos relevantes se citan, saneados, en los informes.)
+*.msf
+.msf4/
+sqlmap-output/
+*.sqlite
+*.db
+responder/logs/
+
+# --- Docker / runtime local ------------------------------------------
+docker-compose.override.yml
+**/data/volumes/
+
+# --- Python / herramientas auxiliares ---------------------------------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Editores y sistema operativo -------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- Claude Code: configuración local ---------------------------------
+.claude/settings.local.json
